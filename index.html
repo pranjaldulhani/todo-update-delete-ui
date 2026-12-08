@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo Manager</h1>
+    <div id="message"></div>
+
+    <form id="todoForm">
+      <input type="text" id="title" placeholder="Enter todo" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr><th>ID</th><th>Title</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="todoTable"></tbody>
+    </table>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <h3>Edit Todo</h3>
+      <input type="text" id="editTitle">
+      <label><input type="checkbox" id="editCompleted"> Completed</label>
+      <div class="modal-btns">
+        <button id="saveBtn">Save</button>
+        <button id="cancelBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
